@@ -16,7 +16,7 @@ lazy val appDependencies: Seq[ModuleID] = compile ++ test()
 lazy val appDependenciesIt: Seq[ModuleID] = it()
 lazy val appName: String = "nrs-retrieval-frontend"
 val currentScalaVersion = "3.3.7"
-val bootstrapPlayVersion = "10.8.0"
+val bootstrapPlayVersion = "10.9.0"
 
 lazy val compile = Seq(
   ws,
@@ -26,7 +26,7 @@ lazy val compile = Seq(
   "commons-io" % "commons-io" % "2.22.0"
 )
 def test(scope: String = "test"): Seq[ModuleID] = Seq(
-  "org.scalatest" %% "scalatest" % "3.2.19" % scope,
+  "org.scalatest" %% "scalatest" % "3.2.20" % scope,
   "org.playframework" %% "play-test" % current % scope,
   "org.scalatestplus" %% "mockito-5-12" % "3.2.19.0" % Test,
   "com.vladsch.flexmark" % "flexmark-all" % "0.64.8" % scope,
